@@ -1,0 +1,44 @@
+{
+	"FormID": "Player",
+	"DisplayName": "Aurelia",
+	"Gender": "Female",
+	"Health": 110.0,
+	"HealthFraction": 1.0,
+	"EnergyFraction": 1.0,
+	"ShieldsFraction": 0.0,
+	"Experience": 0,
+	"Level": 1,
+	"BaseStats": {
+		"MaxHealth": 0.0,
+		"DamageResistance": {
+			"Normal": 0.0,
+			"Impact": 0.0,
+			"Explosive": 0.0,
+			"Energy": 0.0,
+			"Poison": 0.0,
+			"Thermal": 0.0,
+			"Radiation": 0.0
+		},
+		"DamageThreshold": {
+			"Normal": 0.0,
+			"Impact": 0.0,
+			"Explosive": 0.0,
+			"Energy": 0.0,
+			"Poison": 0.0,
+			"Thermal": 0.0,
+			"Radiation": 0.0
+		},
+		"Stats": {
+			
+		},
+		"Skills": {
+			
+		}
+	},
+	"Conditions": [],
+	"Inventory": {
+		"Items": []
+	},
+	"AmmoInMagazine": {},
+	"EquippedIDs": {}
+}
